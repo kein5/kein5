@@ -132,10 +132,10 @@ def astarot_card(theme, version):
 <image href="{uri}" x="34" y="24" width="{w}" height="{h:.0f}"/>
 {pill(c, version or "in development", W-32, 30)}
 {wave(c, 760, 92, n=17, gap=7, amp=40, color=c['wave2'], color2=c['wave'], seed=2.1)}
-<text x="36" y="116" font-family="{FONT}" font-size="15.5" fill="{c['ink']}">Read captions in VRChat and let ASTAROT speak your translations aloud, with local</text>
-<text x="36" y="138" font-family="{FONT}" font-size="15.5" fill="{c['ink']}">models on Windows and Linux. <tspan fill="{c['sub']}" font-size="13.5">音声認識、翻訳、字幕、読み上げをまとめたVRChat向けツールです。</tspan></text>
+<text x="36" y="116" font-family="{FONT}" font-size="15.5" fill="{c['ink']}">Compose speech recognition, translation, captions and read-aloud as a node graph,</text>
+<text x="36" y="138" font-family="{FONT}" font-size="15.5" fill="{c['ink']}">with local models on Windows and Linux. <tspan fill="{c['sub']}" font-size="13.5">音声認識、翻訳、字幕、読み上げをノードグラフで組み立てるツールです。主な用途はVRChatです。</tspan></text>
 {chips}'''
-    return svg(W, H, body, "ASTAROT — speech recognition, translation, captions and read-aloud for VRChat")
+    return svg(W, H, body, "ASTAROT — a node graph for speech recognition, translation, captions and read-aloud")
 
 def principles(theme):
     c = THEMES[theme]; W, H = 880, 150
