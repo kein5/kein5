@@ -68,10 +68,10 @@ def hero(theme):
 {wave(c, cx, cy, n=13, gap=7, amp=46, color=c['wave'], color2=c['wave2'])}
 <text x="48" y="66" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{c['accent']}">KEIN5 · RUST / VR / SPEECH</text>
 <text x="46" y="118" font-family="{FONT}" font-size="46" font-weight="800" fill="{c['ink']}">keichan</text>
-<text x="48" y="158" font-family="{FONT}" font-size="18.5" font-weight="600" fill="{c['ink']}">Tools for talking across languages in VR</text>
-<text x="48" y="188" font-family="{FONT}" font-size="14.5" fill="{c['sub']}">I build ASTAROT — speech recognition, translation, captions and</text>
-<text x="48" y="210" font-family="{FONT}" font-size="14.5" fill="{c['sub']}">read-aloud for VRChat — and the tools it needs around it.</text>'''
-    return svg(W, H, body, "keichan — tools for talking across languages in VR")
+<text x="48" y="158" font-family="{FONT}" font-size="18.5" font-weight="600" fill="{c['ink']}">A node graph for speech, translation and captions</text>
+<text x="48" y="188" font-family="{FONT}" font-size="14.5" fill="{c['sub']}">I build ASTAROT, which composes speech recognition, translation,</text>
+<text x="48" y="210" font-family="{FONT}" font-size="14.5" fill="{c['sub']}">captions and read-aloud as a node graph — built around VRChat, not limited to it.</text>'''
+    return svg(W, H, body, "keichan — a node graph for speech, translation and captions")
 
 # repo, english lines, japanese line, meta, fallback status
 PROJECTS = [

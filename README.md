@@ -1,8 +1,8 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="keichan — tools for talking across languages in VR"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="keichan — a node graph for speech, translation and captions"></picture>
 
-I work on ASTAROT and the tools it needs. ASTAROT is a desktop app that recognises speech, translates it, shows captions in VR and reads translations aloud, with local models on Windows and Linux. Building it properly turned out to need a VR keyboard, a way to test overlays on a real headset, a design system, a package manager for models and a few more things, so those live here as separate projects. Most of the code is Rust.
+I build ASTAROT, a desktop app that composes speech recognition, translation, captions and text-to-speech as a node graph, extendable with plugins. Its main use today is talking across languages in VRChat, running local models on Windows and Linux. Around it are the tools it needed along the way, each a separate project. Most of the code is Rust.
 
-VRChatで言葉の壁を越えて話すためのツールを作っています。中心はASTAROTで、音声認識、翻訳、字幕、読み上げをローカルモデルで動かすWindows／Linux向けのアプリです。まわりにあるのは、それを作る過程で必要になったツールです。
+ASTAROTを作っています。音声認識、翻訳、字幕、読み上げをノードグラフで組み立て、プラグインで広げられるWindows／Linux向けのアプリです。主な用途は、VRChatで言葉の壁を越えて話すことです。まわりにあるのは、それを作る過程で必要になったツールです。
 
 ## The main project
 
